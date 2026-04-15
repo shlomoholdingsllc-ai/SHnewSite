@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us | Shlomo Holdings LLC</title>
+  <meta name="description" content="Get a free digital marketing strategy session from Shlomo Holdings LLC. Tell us about your business goals and we'll craft a custom growth plan.">
+  <meta property="og:title" content="Contact Us | Shlomo Holdings LLC">
+  <meta property="og:description" content="Get a free digital marketing strategy session from Shlomo Holdings LLC. Tell us about your business goals and we'll craft a custom growth plan.">
+  <meta property="og:type" content="website">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Inter:wght@400;500;600&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            navy: '#0f1628',
+            charcoal: '#1a1f35',
+            slate: '#232940',
+            gold: '#c9a84c',
+            'gold-hover': '#d4af37',
+            'off-white': '#f0ece2',
+            silver: '#a0a4b8',
+            platinum: '#3a3f55',
+            'soft-white': '#faf9f6',
+          },
+          fontFamily: {
+            heading: ['Playfair Display', 'serif'],
+            body: ['Inter', 'sans-serif'],
+            logo: ['Cormorant Garamond', 'serif'],
+          }
+        }
+      }
+    }
+  </script>
+  <link rel="stylesheet" href="assets/css/custom.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "Shlomo Holdings LLC",
+    "description": "Full-service digital marketing agency",
+    "telephone": "+1-888-265-5576",
+    "email": "shlomoholdingsllc@shlomoholdingsllc.com",
+    "url": "https://shlomoholdingsllc.com"
+  }
+  </script>
+</head>
+<body class="bg-navy font-body text-off-white">
+  <div id="site-header"></div>
+
+  <main>
+
+    <!-- ========== HERO ========== -->
+    <section class="bg-navy pt-32 pb-16 text-center">
+      <div class="max-w-4xl mx-auto px-6">
+        <h1 class="font-heading text-5xl md:text-6xl text-off-white leading-tight">
+          Let's Build Something Great Together
+        </h1>
+        <p class="text-xl text-silver mt-4 max-w-2xl mx-auto">
+          Tell us about your business and goals. We'll craft a custom strategy — free of charge.
+        </p>
+        <div class="gold-divider max-w-xs mx-auto mt-8"></div>
+      </div>
+    </section>
+
+    <!-- ========== TWO-COLUMN LAYOUT ========== -->
+    <section class="bg-navy py-16">
+      <div class="max-w-6xl mx-auto px-6">
+        <div class="grid grid-cols-1 lg:grid-cols-5 gap-12">
+
+          <!-- LEFT: FORM -->
+          <div class="lg:col-span-3">
+            <div class="bg-slate rounded-lg p-8">
+              <h2 class="font-heading text-2xl text-off-white mb-6">Request Your Free Strategy Session</h2>
+              <form action="https://formspree.io/f/YOUR_FORM_ID" method="POST" class="space-y-6">
+
+                <!-- Business Name -->
+                <div>
+                  <label class="block text-silver text-sm mb-2" for="business_name">Business Name</label>
+                  <input type="text" id="business_name" name="business_name" required
+                    class="w-full bg-navy border border-platinum text-off-white rounded px-4 py-3 font-body">
+                </div>
+
+                <!-- Your Name -->
+                <div>
+                  <label class="block text-silver text-sm mb-2" for="name">Your Name</label>
+                  <input type="text" id="name" name="name" required
+                    class="w-full bg-navy border border-platinum text-off-white rounded px-4 py-3 font-body">
+                </div>
+
+                <!-- Email + Phone row -->
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                  <div>
+                    <label class="block text-silver text-sm mb-2" for="email">Email</label>
+                    <input type="email" id="email" name="email" required
+                      class="w-full bg-navy border border-platinum text-off-white rounded px-4 py-3 font-body">
+                  </div>
+                  <div>
+                    <label class="block text-silver text-sm mb-2" for="phone">Phone</label>
+                    <input type="tel" id="phone" name="phone"
+                      class="w-full bg-navy border border-platinum text-off-white rounded px-4 py-3 font-body">
+                  </div>
+                </div>
+
+                <!-- Website URL -->
+                <div>
+                  <label class="block text-silver text-sm mb-2" for="website">Website URL</label>
+                  <input type="url" id="website" name="website" placeholder="https://"
+                    class="w-full bg-navy border border-platinum text-off-white rounded px-4 py-3 font-body">
+                </div>
+
+                <!-- Services Interested In -->
+                <div>
+                  <label class="block text-silver text-sm mb-2">Services Interested In</label>
+                  <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 mt-2">
+                    <label class="flex items-center gap-2 text-silver text-sm cursor-pointer">
+                      <input type="checkbox" name="services" value="SEO" class="accent-gold w-4 h-4"> SEO
+                    </label>
+                    <label class="flex items-center gap-2 text-silver text-sm cursor-pointer">
+                      <input type="checkbox" name="services" value="PPC Advertising" class="accent-gold w-4 h-4"> PPC Advertising
+                    </label>
+                    <label class="flex items-center gap-2 text-silver text-sm cursor-pointer">
+                      <input type="checkbox" name="services" value="Social Media Marketing" class="accent-gold w-4 h-4"> Social Media Marketing
+                    </label>
+                    <label class="flex items-center gap-2 text-silver text-sm cursor-pointer">
+                      <input type="checkbox" name="services" value="Web Design & Development" class="accent-gold w-4 h-4"> Web Design &amp; Development
+                    </label>
+                    <label class="flex items-center gap-2 text-silver text-sm cursor-pointer">
+                      <input type="checkbox" name="services" value="Content Marketing" class="accent-gold w-4 h-4"> Content Marketing
+                    </label>
+                    <label class="flex items-center gap-2 text-silver text-sm cursor-pointer">
+                      <input type="checkbox" name="services" value="Email Marketing" class="accent-gold w-4 h-4"> Email Marketing
+                    </label>
+                    <label class="flex items-center gap-2 text-silver text-sm cursor-pointer">
+                      <input type="checkbox" name="services" value="Reputation Management" class="accent-gold w-4 h-4"> Reputation Management
+                    </label>
+                    <label class="flex items-center gap-2 text-silver text-sm cursor-pointer">
+                      <input type="checkbox" name="services" value="Branding & Creative" class="accent-gold w-4 h-4"> Branding &amp; Creative
+                    </label>
+                    <label class="flex items-center gap-2 text-silver text-sm cursor-pointer">
+                      <input type="checkbox" name="services" value="Analytics & Reporting" class="accent-gold w-4 h-4"> Analytics &amp; Reporting
+                    </label>
+                    <label class="flex items-center gap-2 text-silver text-sm cursor-pointer">
+                      <input type="checkbox" name="services" value="Conversion Optimization" class="accent-gold w-4 h-4"> Conversion Optimization
+                    </label>
+                  </div>
+                </div>
+
+                <!-- Monthly Budget Range -->
+                <div>
+                  <label class="block text-silver text-sm mb-2" for="budget">Monthly Budget Range</label>
+                  <select id="budget" name="budget"
+                    class="w-full bg-navy border border-platinum text-off-white rounded px-4 py-3 font-body">
+                    <option value="" disabled selected>Select a range</option>
+                    <option value="Under $1,000">Under $1,000</option>
+                    <option value="$1,000 - $5,000">$1,000 - $5,000</option>
+                    <option value="$5,000 - $10,000">$5,000 - $10,000</option>
+                    <option value="$10,000 - $25,000">$10,000 - $25,000</option>
+                    <option value="$25,000+">$25,000+</option>
+                  </select>
+                </div>
+
+                <!-- Message -->
+                <div>
+                  <label class="block text-silver text-sm mb-2" for="message">Message</label>
+                  <textarea id="message" name="message" rows="4"
+                    class="w-full bg-navy border border-platinum text-off-white rounded px-4 py-3 font-body resize-none"
+                    placeholder="Tell us about your goals..."></textarea>
+                </div>
+
+                <!-- Submit -->
+                <button type="submit"
+                  class="w-full bg-gold hover:bg-gold-hover text-navy font-semibold py-4 rounded text-lg transition-colors duration-300">
+                  Request Your Free Strategy Session
+                </button>
+
+              </form>
+            </div>
+          </div>
+
+          <!-- RIGHT: INFO -->
+          <div class="lg:col-span-2">
+            <div class="bg-slate rounded-lg p-8">
+              <h3 class="font-heading text-xl text-off-white mb-6">Get In Touch Directly</h3>
+
+              <!-- Phone -->
+              <div class="flex items-start gap-4 py-3">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                  stroke="#c9a84c" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="shrink-0 mt-0.5">
+                  <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 1.17h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.77a16 16 0 0 0 5.55 5.55l1.12-.95a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7a2 2 0 0 1 1.72 2.03z"/>
+                </svg>
+                <div>
+                  <a href="tel:+18882655576" class="text-off-white hover:text-gold transition-colors">+1 (888) 265-5576</a>
+                </div>
+              </div>
+
+              <!-- Email -->
+              <div class="flex items-start gap-4 py-3">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                  stroke="#c9a84c" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="shrink-0 mt-0.5">
+                  <rect width="20" height="16" x="2" y="4" rx="2"/>
+                  <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/>
+                </svg>
+                <div>
+                  <a href="mailto:shlomoholdingsllc@shlomoholdingsllc.com"
+                    class="text-off-white hover:text-gold transition-colors break-all">shlomoholdingsllc@shlomoholdingsllc.com</a>
+                </div>
+              </div>
+
+              <!-- Hours -->
+              <div class="flex items-start gap-4 py-3">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                  stroke="#c9a84c" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="shrink-0 mt-0.5">
+                  <circle cx="12" cy="12" r="10"/>
+                  <polyline points="12 6 12 12 16 14"/>
+                </svg>
+                <div>
+                  <span class="text-silver">Monday - Friday, 9AM - 6PM EST</span>
+                </div>
+              </div>
+
+              <div class="gold-divider my-6"></div>
+
+              <h3 class="font-heading text-xl text-off-white mb-4">Follow Us</h3>
+              <div class="flex gap-4">
+
+                <!-- LinkedIn -->
+                <a href="#" class="text-silver hover:text-gold transition-colors">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/>
+                    <rect width="4" height="12" x="2" y="9"/>
+                    <circle cx="4" cy="4" r="2"/>
+                  </svg>
+                </a>
+
+                <!-- Facebook -->
+                <a href="#" class="text-silver hover:text-gold transition-colors">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/>
+                  </svg>
+                </a>
+
+                <!-- Instagram -->
+                <a href="#" class="text-silver hover:text-gold transition-colors">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                    <rect width="20" height="20" x="2" y="2" rx="5" ry="5"/>
+                    <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/>
+                    <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
+                  </svg>
+                </a>
+
+                <!-- X (Twitter) -->
+                <a href="#" class="text-silver hover:text-gold transition-colors">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M4 4l16 16M4 20L20 4"/>
+                  </svg>
+                </a>
+
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <div id="site-footer"></div>
+
+  <script src="components/loader.js" data-base="."></script>
+  <script>
+    // Scroll animation observer
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('visible'); });
+    }, { threshold: 0.1 });
+    document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
+  </script>
+
+  <!-- Form validation -->
+  <script>
+    document.querySelector('form')?.addEventListener('submit', function(e) {
+      const checked = this.querySelectorAll('input[name="services"]:checked');
+      if (checked.length === 0) {
+        e.preventDefault();
+        alert('Please select at least one service you are interested in.');
+      }
+    });
+  </script>
+
+</body>
+</html>
