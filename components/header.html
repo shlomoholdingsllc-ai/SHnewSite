@@ -1,0 +1,114 @@
+<!-- Site Header: injected by loader.js into <div id="site-header"> -->
+<header class="fixed top-0 left-0 right-0 z-50 bg-[#0f1628] border-b border-[#3a3f55]/50">
+  <div class="max-w-7xl mx-auto flex items-center justify-between py-4 px-6">
+
+    <!-- Logo -->
+    <a href="index.html" class="flex flex-col items-start leading-none no-underline">
+      <span class="font-['Cormorant_Garamond'] text-[#c9a84c] tracking-[0.3em] text-xl font-semibold uppercase">
+        SHLOMO HOLDINGS
+      </span>
+      <hr class="border-0 h-px bg-[#c9a84c] w-1/2 my-0.5">
+      <span class="text-xs tracking-[0.5em] text-[#a0a4b8] uppercase">LLC</span>
+    </a>
+
+    <!-- Desktop Nav -->
+    <nav class="hidden lg:flex items-center gap-8">
+      <a href="index.html" data-page="index.html"
+         class="text-[#f0ece2] hover:text-[#c9a84c] transition-colors duration-300 text-sm uppercase tracking-wider font-medium">
+        Home
+      </a>
+      <a href="services.html" data-page="services.html"
+         class="text-[#f0ece2] hover:text-[#c9a84c] transition-colors duration-300 text-sm uppercase tracking-wider font-medium">
+        Services
+      </a>
+      <a href="about.html" data-page="about.html"
+         class="text-[#f0ece2] hover:text-[#c9a84c] transition-colors duration-300 text-sm uppercase tracking-wider font-medium">
+        About
+      </a>
+      <a href="case-studies.html" data-page="case-studies.html"
+         class="text-[#f0ece2] hover:text-[#c9a84c] transition-colors duration-300 text-sm uppercase tracking-wider font-medium">
+        Case Studies
+      </a>
+      <a href="blog.html" data-page="blog.html"
+         class="text-[#f0ece2] hover:text-[#c9a84c] transition-colors duration-300 text-sm uppercase tracking-wider font-medium">
+        Blog
+      </a>
+      <a href="contact.html" data-page="contact.html"
+         class="text-[#f0ece2] hover:text-[#c9a84c] transition-colors duration-300 text-sm uppercase tracking-wider font-medium">
+        Contact
+      </a>
+    </nav>
+
+    <!-- Desktop CTA + Mobile Hamburger -->
+    <div class="flex items-center gap-4">
+      <!-- CTA Button (desktop) -->
+      <a href="contact.html"
+         class="hidden lg:inline-block bg-[#c9a84c] hover:bg-[#d4af37] text-[#0f1628] font-semibold px-6 py-2.5 rounded text-sm uppercase tracking-wider transition-colors duration-300">
+        Free Consultation
+      </a>
+
+      <!-- Hamburger (mobile) -->
+      <button id="mobile-menu-toggle" class="lg:hidden text-[#f0ece2] focus:outline-none" aria-label="Open menu">
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+        </svg>
+      </button>
+    </div>
+
+  </div>
+</header>
+
+<!-- Mobile Overlay -->
+<div id="mobile-overlay" class="fixed inset-0 bg-black/50 z-40 hidden"></div>
+
+<!-- Mobile Drawer -->
+<div id="mobile-drawer" class="fixed top-0 left-0 h-full w-72 bg-[#0f1628] z-50 -translate-x-full transition-transform duration-300 border-r border-[#3a3f55] flex flex-col">
+
+  <!-- Drawer Logo -->
+  <div class="py-6 px-6 border-b border-[#3a3f55]/50">
+    <a href="index.html" class="flex flex-col items-start leading-none no-underline">
+      <span class="font-['Cormorant_Garamond'] text-[#c9a84c] tracking-[0.3em] text-lg font-semibold uppercase">
+        SHLOMO HOLDINGS
+      </span>
+      <hr class="border-0 h-px bg-[#c9a84c] w-1/2 my-0.5">
+      <span class="text-xs tracking-[0.5em] text-[#a0a4b8] uppercase">LLC</span>
+    </a>
+  </div>
+
+  <!-- Drawer Nav Links -->
+  <nav class="flex flex-col flex-1 pt-4">
+    <a href="index.html" data-page="index.html"
+       class="text-[#f0ece2] hover:text-[#c9a84c] transition-colors duration-300 text-sm uppercase tracking-wider font-medium py-3 px-6">
+      Home
+    </a>
+    <a href="services.html" data-page="services.html"
+       class="text-[#f0ece2] hover:text-[#c9a84c] transition-colors duration-300 text-sm uppercase tracking-wider font-medium py-3 px-6">
+      Services
+    </a>
+    <a href="about.html" data-page="about.html"
+       class="text-[#f0ece2] hover:text-[#c9a84c] transition-colors duration-300 text-sm uppercase tracking-wider font-medium py-3 px-6">
+      About
+    </a>
+    <a href="case-studies.html" data-page="case-studies.html"
+       class="text-[#f0ece2] hover:text-[#c9a84c] transition-colors duration-300 text-sm uppercase tracking-wider font-medium py-3 px-6">
+      Case Studies
+    </a>
+    <a href="blog.html" data-page="blog.html"
+       class="text-[#f0ece2] hover:text-[#c9a84c] transition-colors duration-300 text-sm uppercase tracking-wider font-medium py-3 px-6">
+      Blog
+    </a>
+    <a href="contact.html" data-page="contact.html"
+       class="text-[#f0ece2] hover:text-[#c9a84c] transition-colors duration-300 text-sm uppercase tracking-wider font-medium py-3 px-6">
+      Contact
+    </a>
+  </nav>
+
+  <!-- Drawer CTA -->
+  <div class="p-6 border-t border-[#3a3f55]/50">
+    <a href="contact.html"
+       class="block w-full text-center bg-[#c9a84c] hover:bg-[#d4af37] text-[#0f1628] font-semibold px-6 py-2.5 rounded text-sm uppercase tracking-wider transition-colors duration-300">
+      Free Consultation
+    </a>
+  </div>
+
+</div>
